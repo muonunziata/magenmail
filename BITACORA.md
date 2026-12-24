@@ -11,3 +11,9 @@
 **Qué:** se crea `magenmail` con el plugin, el instalador, la guía, las capturas y su script de empaquetado.
 **Por qué:** muo pidió guardar en un repositorio aparte todo lo relacionado con MAGEN Mail.
 **Probado:** el zip generado con `herramientas/empaquetar.sh` es idéntico, archivo por archivo, al entregado.
+
+## 24-dic-2026 · MAGEN Mail 1.0.1 en este repositorio
+**Qué:** se trae de `magensystem` la versión 1.0.1 (el logo y el nombre de los correos llevan a magenfold.com, también desde el hub). `instalador/magen-mail.zip` pasa a ser la 1.0.1 y la 1.0.0 queda en `instalador/old/`.
+**Por qué:** muo pidió tener en los instaladores la última versión de cada plugin; aquí seguía la 1.0.0.
+**Probado:** el contenido del zip es idéntico a `magen-mail/` y al zip que se instala desde `magensystem`. No se volvió a probar en WordPress.
+**Archivos:** `magen-mail/magen-mail.php`, `magen-mail/includes/class-mm-core.php`, `instalador/`, `CHANGELOG.md`, `README.md`.

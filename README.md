@@ -16,7 +16,8 @@ Se instala en los dos sitios de MAGEN System: magenfold.com (Portal + Admin) y e
 | Carpeta | Qué hay |
 |---|---|
 | `magen-mail/` | El plugin. |
-| `instalador/magen-mail.zip` | El zip listo para subir en Plugins → Añadir nuevo → Subir. |
+| `instalador/magen-mail.zip` | El zip listo para subir en Plugins → Añadir nuevo → Subir (versión 1.0.1). |
+| `instalador/old/` | Versiones anteriores del zip. |
 | `docs/INSTALAR.md` | Instalación, DNS en GoDaddy y solución de problemas. |
 | `herramientas/empaquetar.sh` | Regenera el zip después de un cambio. |
 | `capturas/` | Pantallas del plugin y de los correos. |
