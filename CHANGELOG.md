@@ -1,5 +1,8 @@
 # Cambios
 
+## 1.0.1 (14-dic-2026)
+- El logo y el nombre de los correos llevan siempre a magenfold.com, también en los que salen del hub.
+
 ## 1.0.0 (12-dic-2026)
 - **MAGEN Mail 1.0.0**: plugin propio para el correo, sin depender de servicios externos. Se instala en los dos sitios y se encarga de todos los correos (registro, avisos, contraseñas, alertas y los de WordPress):
   - Remitente **Magen Fold <info@magenfold.com>** y Responder a info@.
